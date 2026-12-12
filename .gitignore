@@ -1,0 +1,18 @@
+# katalogi budowania
+build/
+out/
+cmake-build-*/
+
+# pliki IDE
+.vs/
+.vscode/
+.idea/
+
+# skompilowane programy
+*.exe
+*.o
+*.obj
+euro_simulation
+
+# wyniki generowane przez program
+wyniki*.csv
